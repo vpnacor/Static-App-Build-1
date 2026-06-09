@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #198754, #28a745);
+}
+
+/* ================================================================================ */
+/* CONTAINER WRAPPER */
+.container-wrapper {
+    background-image: url('./images/bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.container-wrapper .container-fluid {
+    flex-grow: 1;
+    box-sizing: border-box;
+    padding: -2.3rem 5% 4rem 5%;
+}
+
+
+/* ================================================================================ */
+
+/* Navbar */
+
+
+/* Navbar Button */
+.navbar-nav .nav-btn {
+    width: 150px;
+    height: 45px;
+    border-radius: 50px;
+    background: none;
+    border: 1px solid gray;
+    color: white;
+    cursor: pointer;
+    font-family: "Cherry Bomb One", system-ui;
+    font-size: 20px;
+    
+}
+
+.navbar-nav .nav-btn:hover {
+    width: 150px;
+    height: 45px;
+    border-radius: 50px;
+    background: none;
+    border: 1px solid gray;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+    
+}
+
+#span-qoute{
+    font-size: 0.8rem;
+}
+
+.container-fluid img {
+    width: 100px;
+    height: 100px;
+}
+/* =================================================== */
+    /* HERO SECTION */
+
+.hero-section {
+    max-width: 800px;
+    color: #ffffff;
+}
+
+.sub-headline {
+    font-family: 'Caveat', 'Brush Script MT', cursive;
+    color: #83c932;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0 0 1.5rem 0;
+    letter-spacing: -1px;
+}
+
+
+.accent-text {
+    color: #83c932;
+}
+
+.description {
+    font-size: 1.15rem;
+    color: #e0e0e0;
+    line-height: 1.6;
+    max-width: 650px;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem 2.2rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.cta-buttons .btn-primary {
+    background-color: #83c932;
+    color: #1c2b0d;
+    border-radius: 50px;
+    padding: 0.7rem;
+    border: 2px solid #83c932;
+    box-shadow: 0 0 20px rgba(131, 201, 50, 0.4);
+}
+
+.cta-buttons .btn-primary:hover {
+    background-color: #72b127;
+    border-color: #72b127;
+    box-shadow: 0 0 25px rgba(131, 201, 50, 0.6);
+}
+
+.cta-buttons .btn-outline {
+    background-color: transparent;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.cta-buttons .btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.8);
+    color: white
+} 
+
+.btn &rarr; {
+    margin-left: 8px;
+}
+
+
+.hero-image-container {
+    padding: 2rem;
+}
+
+.hero-image-container .hero-image{
+    padding: 2rem;
+    width: 385px;
+}
+
+/* =================================================== */
+/* CAROUSEL SECTION */
+
+.wellness-section {
+    min-height: 70vh;
+    background: linear-gradient(135deg, #198754, #28a745);
+    color: #fff;
+    padding: 80px 20px;
+}
+
+.wellness-content {
+    max-width: 800px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.section-title {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: 'Caveat', 'Brush Script MT', cursive;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+#carouselExampleDark .carousel-item img {
+    height: 800px;         
+    object-fit: cover;      
+    width: 100%;
+}
+
+#carouselExampleDark .carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    bottom: 20%;
+}
+
+#carouselExampleDark .carousel-caption h5,
+#carouselExampleDark .carousel-caption p {
+    color: #fff;
+}
+
+#carouselExampleDark .carousel-caption p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* =================================================== */
+
+/* CARD SECTION */
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+.card:hover {
+    border: none;
+    border-radius: 15px;
+     transform: scale(1.05);
+}
+
+.card-title{
+    font-family: 'Caveat', 'Brush Script MT', cursive;
+    font-size: 3rem;
+}
+
+/* =================================================== */
+/* FOOTER */
+
+.footer-section {
+    background: linear-gradient(135deg, #198754, #28a745);
+}
+
+.footer-section h4 {
+    margin-bottom: 15px;
+}
+
+.footer-link {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.4rem;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffd700;
+    transform: translateY(-3px);
+}
